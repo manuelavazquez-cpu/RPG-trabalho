@@ -1,11 +1,12 @@
 # RPG-trabalhoprograma {                
+     programa {                
     inclua biblioteca Util --> u                
     funcao inicio() {                
         inteiro vida_player = 200                
         inteiro ataque_player = 20   
-        inteiro ataque_especial_player = 2            
+        inteiro ataque_especial_player = 5            
         inteiro vida_boss = 300               
-        inteiro ataque_boss = 30         
+        inteiro ataque_boss = 25         
         inteiro pocoes = 2 
         inteiro opcao                
         
@@ -66,3 +67,6 @@
             escreva("\nVocê foi derrotado pelo boss...\n")                
         }                
     }                
+}
+
+
